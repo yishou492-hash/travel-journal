@@ -20,6 +20,7 @@ PAL = {
     "uk":         ("英国",  dict(sky1="#dde2da", sky2="#9aa79a", sun="#eef1ea", far="#8a978a", mid="#6f7d68", near="#525e4d", water="#9aa79a", ac="#2b5d8a")),
     "iceland":    ("冰岛",  dict(sky1="#d2dcd8", sky2="#8aa0a0", sun="#9be7c4", far="#5d6f69", mid="#4f5d57", near="#37443f", water="#3a6b78", ac="#2b5d8a")),
     "switzerland":("瑞士",  dict(sky1="#d6e6f6", sky2="#7fa8d6", sun="#eaf3fb", far="#7d9cbb", mid="#5b7a99", near="#3e5a76", water="#9cc0e0", ac="#2b5d8a")),
+    "australia":  ("澳大利亚", dict(sky1="#d9f1f6", sky2="#7fcbd6", sun="#ffe9a8", far="#c45c3e", mid="#a04025", near="#6e2c1a", water="#1f6b8a", ac="#2e7d5b")),
 }
 
 def mountains(w, h, base_y, color, peaks, seed=0):
