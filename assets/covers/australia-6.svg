@@ -1,1 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9f1f6"/><stop offset="1" stop-color="#7fcbd6"/></linearGradient><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f6b8a"/><stop offset="1" stop-color="#a04025"/></linearGradient></defs><rect width="1200" height="900" fill="url(#sky)"/><rect y="558" width="1200" height="342" fill="url(#sea)"/><path d="M336,558 a264,270 0 0 1 528,0 Z" fill="#6e2c1a"/><rect x="442" y="558" width="316" height="108" fill="#a04025"/><rect x="210" y="360" width="60" height="198" fill="#c45c3e"/><polygon points="210,360 270,360 240,288" fill="#2e7d5b"/><rect x="930" y="360" width="60" height="198" fill="#c45c3e"/><polygon points="930,360 990,360 960,288" fill="#2e7d5b"/><path d="M360,558 v-162 a60,81 0 0 1 120,0 v162 Z" fill="#6e2c1a" opacity="0.85"/><rect x="14" y="14" width="1172" height="872" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2"/><text x="34" y="866" font-family="'Noto Serif SC',serif" font-size="45" fill="#ffffff" opacity="0.9">澳大利亚 · 06</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="placeholder">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#efe7d6"/><stop offset="1" stop-color="#e3d6bd"/>
+</linearGradient></defs>
+<rect width="800" height="600" fill="url(#sky)"/>
+<circle cx="200" cy="140" r="46" fill="#cda35c" opacity="0.5"/>
+<rect x="0" y="392" width="800" height="208" fill="#d8c9ac"/>
+<rect x="0" y="392" width="800" height="4" fill="#b0823c" opacity="0.7"/>
+<path d="M0,392 C160,358 300,426 460,392 C620,358 760,426 800,392" stroke="#6f7d45" stroke-width="10" fill="none" opacity="0.9"/><path d="M0,437 C160,403 300,471 460,437 C620,403 760,471 800,437" stroke="#6f7d45" stroke-width="10" fill="none" opacity="0.72"/><path d="M0,487 C160,453 300,521 460,487 C620,453 760,521 800,487" stroke="#6f7d45" stroke-width="10" fill="none" opacity="0.54"/><rect x="0" y="542" width="800" height="58" fill="#6f7d45" opacity="0.4"/>
+</svg>

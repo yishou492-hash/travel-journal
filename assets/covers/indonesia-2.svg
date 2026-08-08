@@ -1,1 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cdeede"/><stop offset="1" stop-color="#5bb39a"/></linearGradient><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f8f86"/><stop offset="1" stop-color="#1f6b5f"/></linearGradient></defs><rect width="1200" height="900" fill="url(#sky)"/><rect y="558" width="1200" height="342" fill="url(#sea)"/><path d="M0,900 L0,352 L300,319 L600,404 L900,440 L1200,331 L1200,900 Z" fill="#2f8f86"/><path d="M0,900 L0,503 L240,420 L480,433 L720,531 L960,474 L1200,414 L1200,900 Z" fill="#1f6b5f"/><path d="M0,900 L0,352 L300,319 L600,404 L900,440 L1200,331 L1200,900 Z" fill="#134b43"/><path d="M0,900 L0,603 L200,534 L400,492 L600,534 L800,603 L1000,515 L1200,496 L1200,900 Z" fill="#134b43"/><rect x="14" y="14" width="1172" height="872" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2"/><text x="34" y="866" font-family="'Noto Serif SC',serif" font-size="45" fill="#ffffff" opacity="0.9">印尼 · 02</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="placeholder">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#efe7d6"/><stop offset="1" stop-color="#e3d6bd"/>
+</linearGradient></defs>
+<rect width="800" height="600" fill="url(#sky)"/>
+<circle cx="200" cy="140" r="46" fill="#cda35c" opacity="0.5"/>
+<rect x="0" y="392" width="800" height="208" fill="#d8c9ac"/>
+<rect x="0" y="392" width="800" height="4" fill="#b0823c" opacity="0.7"/>
+<polygon points="0,392 150,242 300,392 460,187 640,392 800,272 800,600 0,600" fill="#b15a3c" opacity="0.9"/><polygon points="0,392 230,302 470,392 660,262 800,392 800,600 0,600" fill="#b15a3c" opacity="0.55"/>
+</svg>
