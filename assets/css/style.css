@@ -401,9 +401,11 @@ a { color: inherit; text-decoration: none; }
 .gallery figure:hover .ph img { transform: scale(1.06); }
 .gallery figcaption { font-size: 13px; color: var(--muted); margin-top: 8px; letter-spacing: .04em; }
 
-.next-dest { border-top: 2px solid var(--ink); padding: 40px 0 70px; text-align: center; }
-.next-dest a { font-family: var(--sans); font-weight: 900; font-size: 20px; background: var(--ink); color: var(--gold); padding: 12px 22px; letter-spacing: .04em; }
+.next-dest { border-top: 2px solid var(--ink); padding: 40px 0 70px; display: flex; align-items: center; justify-content: center; gap: 14px 22px; flex-wrap: wrap; }
+.next-dest a { font-family: var(--sans); font-weight: 900; font-size: 15.5px; background: var(--ink); color: var(--gold); padding: 11px 20px; letter-spacing: .02em; transition: background .2s, color .2s; }
 .next-dest a:hover { background: var(--gold); color: var(--ink); }
+.next-dest a.prev::before { content: "←\00a0"; }
+.next-dest a.next::after { content: "\00a0→"; }
 
 /* ----------------------------------------------------------
    作者页 Works
